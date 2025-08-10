@@ -1,0 +1,492 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+body{
+    overflow-x: hidden;
+    background-color: #1a1816;
+    color: #C4A661;
+    font-family: Georgia, serif;
+}
+
+/* navegador */
+nav
+{
+    width: 100%;
+    position: fixed;
+    margin-bottom: 100px;
+    z-index: 3;   
+    overflow:visible;
+    top: 0;
+    left: 0;
+   
+}
+.navegador li
+{
+    float: left;
+     transition: all ease 300ms;
+     position: relative;
+  
+}
+.imgmenu{
+
+    margin-top: 12px;
+    margin-left: 30px;
+    margin-right: 20px;
+}
+.idioma
+{
+    text-align: center;
+    margin-top: 25px;
+    float: right;
+    width: 200px;
+    margin-right: 20px;
+    font-family: 'Courier New', Courier, monospace;
+}
+.menu 
+{
+    margin-top:23px ;
+    width: 105px;
+    padding: 10px;
+    text-align: center;
+    font-size: 17px;
+    font-family:'Courier New', Courier, monospace;
+  
+}
+.menu:hover
+{
+    background-color: rgb(248, 182, 14);
+}
+a
+{
+    text-decoration: none;
+    color: black;
+}
+
+nav ul{
+    list-style: none;
+    background-color: rgb(255, 255, 251);
+
+    height: 90px;
+    box-shadow: 1px 1px 1px rgba(0, 0, 0, 0.63);
+}
+
+/* Menu desplegabale */
+
+.navegador li:hover ul{
+    display: block;
+}
+
+.navegador ul{
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color:rgb(255, 255, 251); 
+    width: 300px;
+    text-align: left;
+    height: auto;
+
+}
+
+
+
+.navegador ul li a{
+    display: block;
+    padding: 10px;
+    width: 280px;
+    border-bottom: 1px solid black;
+}
+
+.navegador ul li a:hover{
+    background-color: rgb(248, 182, 14);;
+}
+
+#ImgLeyenda{
+    background-image: url(../imagenLeyendas/cuentos\ colla3.png);
+    width: 100%;
+    height: 600px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    margin-bottom: 60px;
+    
+}
+.seccionleyenda{
+    margin-top: 10px;
+}
+.lineasDelTitulo{
+
+    display: flex;
+    align-items: center;
+    width: 100%;
+    margin: 25px auto;
+
+}
+
+.linea{
+    flex-grow: 1;
+    height: 1px;
+    background-color: rgb(0, 0, 0);
+}
+
+/* PARTE DE LA LLORONA */
+
+#contenedorPrincipal{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    padding-top: 50px;
+}
+
+#llorona{
+    margin: auto;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+#llorona h1{
+    text-align: center;
+    font-size: 25px;
+}
+
+#llorona p{
+    padding: 20px;
+    border-left: 1px solid black ;
+    border-right: 1px solid black;
+    font-size: 17px;
+}
+
+.lallorona{
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    padding-top: 25px;
+    margin-right: 80px;   
+}
+
+.titulollorona{
+    text-align: center;
+    font-size: 35px;
+}
+
+.contenedor{
+    display: block;
+    margin: auto;
+    background-image: url(./imagenesdelasleyendas/forest-fog-misty-camping-ground.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    border: 2px solid  #C4A661;
+}
+
+/* plantilla del contexto culturala de las leyendas */
+
+.contextoCultural{
+    margin-top: 20px;
+    border: 1px solid #C4A661;
+    padding: 10px;
+    
+}
+.contextoCultural p{
+    font-size: 16px;
+    padding-top: 10px;
+}
+.contextoCultural h1{
+    font-size: 23px;
+    text-align: center;
+}
+
+
+
+/* SECCIÓN DE LA CEGUA */
+
+#cegua{
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    padding: 40px;
+    margin-top: 20px;
+}
+
+.tituloCegua{
+    text-align: center;
+    font-size: 35px;
+    padding-top: 10px;
+}
+
+#cegua p{
+    padding: 20px;
+    border-left: 1px solid black ;
+    border-right: 1px solid black;
+    font-size: 17px;
+}
+
+#cegua h1{
+    text-align: center;
+    font-size: 25px;
+}
+
+
+.lacegua{
+  
+    flex-basis: 50%;
+}
+
+.imagenCegua{
+    margin-left: 80px;
+    border: 2px solid #C4A661
+
+}
+
+/* LA CARRETA NAGUA */
+
+.tituloCarreta{
+    margin-top: 140px;
+    text-align: center;
+    font-size: 35px;
+}
+
+.imagenCarreta{
+    margin-top: 40px;
+    width: 100%;
+ 
+}
+
+.imagenCarreta img{
+     border: 2px solid #C4A661;
+     margin-left: 170px;
+     
+}
+
+.laCarreta{
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    
+    
+}
+
+.laCarreta h1{
+    text-align: center;
+}
+
+.laCarreta p{
+    font-size: 17px;
+}
+
+.contexCultural{
+    width: 1000px;
+    height: 310px;
+    margin: 20px;
+    border: 1px solid #C4A661;
+    padding: 20px;
+}
+
+.infoCarreta p{
+    margin-top: 20px;
+}
+
+@media (max-width: 420px)
+{
+    .contenedorPrincipal, .laCarreta
+    {
+    display: flex;
+    flex-direction: column;
+    
+    }
+
+    .imagenCarreta img
+    {
+        width: 80%;
+        height: 200px;
+        margin-inline: 10%;
+    }
+
+    .contexCultural
+    {
+        width: 95%;
+        height: 300px;
+        margin-inline: 3px;
+    }
+
+
+/* Footer */
+     footer .parte1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* espacio entre bloques */
+        padding: 15px;
+        text-align: center;
+    }
+
+    footer .parte1 .caja {
+        max-width: 90%;
+    }
+
+    footer .parte1 img {
+        width: 100px;
+        height: auto;
+    }
+
+    footer .redesSociales {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    footer .derechos {
+        margin-top: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .imagenin img 
+    {
+        width: 100%;
+        height: 300px;
+    }
+}
+
+/* LA MOCUANA */
+
+#contenedorPrincipal2{
+    margin-top: 100px;
+    margin-bottom: 50px;
+    padding-top: 50px;
+}
+
+#Mocuana{
+    margin: auto;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+#Mocuana h1{
+    text-align: center;
+    font-size: 25px;
+}
+
+#Mocuana p{
+    padding: 20px;
+    border-left: 1px solid black ;
+    border-right: 1px solid black;
+    font-size: 17px;
+}
+
+.laMocuana{
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    padding-top: 25px;
+    margin-right: 80px;   
+}
+
+.tituloMocuana{
+    text-align: center;
+    font-size: 35px;
+}
+
+/* LOS CADEJOS */
+
+.tituloCadejo{
+    padding-top: 20px;
+    font-size: 35px;
+    text-align: center;
+}
+#elCadejo{
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    padding: 40px;
+    margin-top: 30px;
+
+}
+#elCadejo h1{
+    text-align: center;
+    font-size: 25px;
+    padding-bottom: 10px;
+}
+
+/* el padre sin cabeza */
+
+#ElPadre{
+    margin: auto;
+    width: 100%;
+    padding: 40px;
+    display: flex;
+    justify-content: space-around;
+   
+}
+
+#ElPadre{
+    text-align: center;
+    font-size: 25px;
+}
+
+#ElPadre{
+    padding: 20px;
+    border-left: 1px solid black ;
+    border-right: 1px solid black;
+    font-size: 17px;
+}
+
+.elPadre{
+    background-size: cover;
+    background-repeat: no-repeat;
+    padding: 30px;
+    padding-top: 25px;
+    margin-right: 80px;   
+}
+
+.titulopadre{
+    text-align: center;
+    font-size: 35px;
+}
+
+/* Pie de pagina */
+.pieDePagina{
+    width: 100%;
+    background-color: #0a141d;
+}
+
+.parte1{
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 45px;
+    padding: 50px 0;
+}
+.pieDePagina .parte1 .caja figure{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.pieDePagina .parte1 .caja figure img{
+    width: 250px;
+}
+
+.pieDePagina .parte1 .caja h2{
+    color: white;
+    margin-bottom: 25px;
+}
+
+.pieDePagina .parte1 .caja p{
+    color: #eaeaea;
+}
+
+.redesSociales a{
+    color: white;
+    width: 45px;
+    height: 45px;
+}

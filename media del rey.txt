@@ -1,0 +1,81 @@
+@media (max-width: 420px)
+{
+    /* NAV */
+    nav ul.navegador {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+
+    nav ul.navegador li {
+        margin: 5px 0;
+    }
+
+    nav ul.navegador img {
+        width: 120px; /* reduce logo */
+        height: auto;
+    }
+
+    nav ul.navegador li.menu a {
+        font-size: 14px; /* texto más pequeño */
+    }
+
+    /* Footer */
+     footer .parte1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* espacio entre bloques */
+        padding: 15px;
+        text-align: center;
+    }
+
+    footer .parte1 .caja {
+        max-width: 90%;
+    }
+
+    footer .parte1 img {
+        width: 100px;
+        height: auto;
+    }
+
+    footer .redesSociales {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    footer .derechos {
+        margin-top: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .imagenin img 
+    {
+        width: 100%;
+        height: 300px;
+    }
+
+    .textoCuentos
+    {
+        display: flex;
+        flex-direction: column; /* apila en columna */
+        gap: 20px; /* separa verticalmente */
+        width: 100%;
+        margin-left: 25px;
+    }
+
+    .reyGrid1, .reyGrid2, .reyGrid3
+    {
+        display: flex;
+        flex-direction: column; /* apila en columna */
+        gap: 20px; /* separa verticalmente */
+    }
+
+    .textoCuentos div img
+    {
+        width: 380px;
+    }
+
+}

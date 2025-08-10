@@ -1,0 +1,141 @@
+@media (max-width: 412px)
+
+
+{
+
+    /* NAV */
+    nav ul.navegador {
+        flex-direction: column;
+        align-items: center;
+        padding: 0;
+    }
+
+    nav ul.navegador li {
+        margin: 5px 0;
+    }
+
+    nav ul.navegador img {
+        width: 120px; /* reduce logo */
+        height: auto;
+    }
+
+    nav ul.navegador li.menu a {
+        font-size: 14px; /* texto más pequeño */
+    }
+
+    .imagenin img
+    {
+        width: 100%;
+        height: 600px;
+    }
+    .MenuLeyendas, .cuentos
+    {
+        display: flex;
+        flex-direction: column; /* Apila verticalmente */
+        align-items: center;    /* Opcional: centrar horizontalmente */
+        
+    }
+
+    .cuentos
+    {
+        margin-top: 2300px;
+    }
+    
+
+   
+
+
+    .informaciónLeyendas {
+        display: flex;
+        flex-direction: column; /* Apila verticalmente */
+        align-items: center; /* Centra horizontalmente */
+        text-align: center; /* Opcional, para centrar el texto */
+    }
+
+    .slider2 {
+        order: 1; /* Asegura que quede primero */
+        width: 100%;
+    }
+
+    .informacion {
+        order: 2; /* Queda debajo */
+        width: 100%;
+    }
+
+    .slider2 img {
+        max-width: 100%;
+        height: auto; /* Para que sean responsivas */
+    }
+    
+    html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Asegura que nada exceda el ancho */
+* {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.informaciónLeyendas 
+{
+    width: 100%;
+    margin: 5px;
+    height: 400px;
+    
+}
+
+.introduccion {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .distribucionintroduccion {
+    flex-direction: column; /* apila texto y slider */
+  }
+
+  .slider1 img {
+    width: 100%; /* que las imágenes se adapten al móvil */
+    height: auto;
+  }
+
+  /* Footer */
+     footer .parte1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 15px; /* espacio entre bloques */
+        padding: 15px;
+        text-align: center;
+    }
+
+    footer .parte1 .caja {
+        max-width: 90%;
+    }
+
+    footer .parte1 img {
+        width: 100px;
+        height: auto;
+    }
+
+    footer .redesSociales {
+        display: flex;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    footer .derechos {
+        margin-top: 10px;
+        font-size: 12px;
+        text-align: center;
+    }
+
+    .imagenin img 
+    {
+        width: 100%;
+        height: 300px;
+    }
+}
